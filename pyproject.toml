@@ -29,7 +29,7 @@ dev = [
     "ruff>=0.8",
 ]
 browser = [
-    "axe-playwright-python==0.1.8",
+    "axe-playwright-python==0.1.9",
     "playwright==1.65.2",
 ]
 
